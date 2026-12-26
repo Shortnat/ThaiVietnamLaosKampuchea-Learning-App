@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; manifest-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="copyright" content="© 2026 One River, Four Tongues. All rights reserved.">
+<link rel="canonical" href="https://shortnat.github.io/ThaiVietnamLaosKampuchea-Learning-App/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>One River, Four Tongues</title>
-<meta name="claude:search" content="One River, Four Tongues: a playful phone-first app to learn Thai, Lao, Khmer and Vietnamese. Four cartoon animals in boats on the Mekong river are the language menu. Each language has 100 phrases in 10 units with flashcards, quizzes, XP, streaks, badges, stories or video and short exercises, plus a page that compares one phrase in all four languages. A language-learning app like Duolingo.">
 <meta name="description" content="Four languages, one river: 100 everyday phrases each in Thai, Lao, Khmer and Vietnamese.">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#ffb03a">
@@ -346,16 +348,20 @@ button:disabled{cursor:default}
 .top{z-index:6}#toast{width:max-content;max-width:min(90%,420px);text-align:center}
 .pagehead{position:relative;overflow:hidden}.pagehead p{max-width:calc(100% - 96px)}.pagehead .char{position:absolute;right:4px;bottom:-14px;width:118px}
 .result .char{width:170px;display:block;margin:-6px auto 0}.result .splash{display:none}.result .rip{stroke:var(--blue2)}
+.credit{text-align:center;color:var(--mut);font-size:12.5px;line-height:1.6;margin:22px 0 0}
+.credit .linkbtn{background:none;border:0;box-shadow:none;color:inherit;font:inherit;text-decoration:underline;padding:8px;min-height:0;cursor:pointer}
+.about{border:0;border-radius:20px;max-width:min(92vw,480px);max-height:86vh;overflow:auto;padding:20px;background:var(--card);color:var(--fg);font-size:15px;line-height:1.5}
+.about::backdrop{background:rgba(20,10,30,.6)}.about h2{margin:0 0 6px}.about h3{margin:16px 0 4px;font-size:16px}.about p{margin:0 0 8px}.about ul{margin:0 0 8px;padding-left:20px}.about .addr{overflow-wrap:anywhere;font-weight:700}
 </style>
 <div id="app"></div>
 <div id="wave" aria-hidden="true"><svg viewBox="0 0 400 60" preserveAspectRatio="none"><path d="M0 60V30q25-30 50 0t50 0 50 0 50 0 50 0 50 0 50 0 50 0v30z" fill="var(--wv)"/></svg><i></i></div>
 <div id="fx"></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="lang-th.js"></script>
-<script src="lang-vi.js"></script>
-<script src="lang-lo.js"></script>
-<script src="lang-km.js"></script>
-<script src="art.js"></script>
-<script src="app.js"></script>
+<script src="lang-th.js?v=2"></script>
+<script src="lang-vi.js?v=2"></script>
+<script src="lang-lo.js?v=2"></script>
+<script src="lang-km.js?v=2"></script>
+<script src="art.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
